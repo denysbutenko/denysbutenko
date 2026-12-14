@@ -1,6 +1,6 @@
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=351613" target="_blank" style="display: block" align="center">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=351613&image_size=auto&color_scheme=dark" width="771" height="auto">
-    <img alt="Dashboard stats of @denysbutenko" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=351613&image_size=auto&color_scheme=light" width="771" height="auto">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
+    <img alt="GitHub stats of @denysbutenko" src="./profile/stats.svg">
   </picture>
-</a>
+</p>
